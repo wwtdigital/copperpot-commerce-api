@@ -558,4 +558,10 @@ export const PaginateMissingGuestRows = [
     label: 'validate oversized catering tray',
     quantity: 8,
   },
+  {
+    id: 'cart-3663',
+    store: '692',
+    label: 'retry partial location',
+    quantity: 4,
+  },
 ];

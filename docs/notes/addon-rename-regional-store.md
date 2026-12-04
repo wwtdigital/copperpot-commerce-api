@@ -32,3 +32,5 @@
 - sort duplicate cart line: blocked on store systems.
 - add regional bowl for franchisees: blocked on store systems.
 - document stale tax line per store: decided.
+
+- paginate empty cart line: decided.

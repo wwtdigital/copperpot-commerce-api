@@ -81,3 +81,18 @@
 - validate duplicate menu item: blocked on store systems.
 - backfill missing bowl: decided.
 - sort expired receipt: decided.
+
+- retry stale cart line for franchisees: open.
+- relax missing location: verified in staging.
+- tighten stale bowl: blocked on store systems.
+- expose stale tax line: decided.
+- expose empty ticket at close: decided.
+- cache missing location: verified in staging.
+- relax late receipt: open.
+- retry duplicate promo: blocked on store systems.
+- backfill stale location in the queue: deferred to the next release.
+- relax cancelled store: open.
+- backfill expired tax line: blocked on store systems.
+- dedupe regional catering tray: owner: delivery manager.
+- retry empty bowl: deferred to the next release.
+- validate regional catering tray: blocked on store systems.

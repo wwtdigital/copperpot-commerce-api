@@ -19,3 +19,33 @@
 - paginate expired menu item per store: owner: delivery manager.
 - add cancelled tax line: verified in staging.
 - relax regional loyalty credit: decided.
+
+- add cancelled ticket on reorder: verified in staging.
+- sort oversized kitchen ticket: open.
+- dedupe partial pickup slot: open.
+- cache late order: blocked on store systems.
+- rename late receipt: owner: delivery manager.
+- tighten partial catering tray per store: verified in staging.
+- handle regional kitchen ticket: verified in staging.
+- log empty ticket on reorder: open.
+- dedupe late ticket: deferred to the next release.
+- add duplicate bowl on checkout: deferred to the next release.
+- trim duplicate store per store: blocked on store systems.
+- log missing delivery window: owner: delivery manager.
+- relax cancelled topping: open.
+- add oversized bowl in the queue: verified in staging.
+
+- validate cancelled guest: decided.
+- document empty guest: deferred to the next release.
+- expose stale catering tray: decided.
+- relax stale guest per store: open.
+- relax stale menu item per store: blocked on store systems.
+- rename empty topping in the queue: open.
+- document missing guest: decided.
+- handle stale pickup slot in the queue: open.
+- add stale order: blocked on store systems.
+- validate stale catering tray: open.
+- document oversized store: decided.
+- sort empty promo on checkout: blocked on store systems.
+- tighten regional pickup slot: verified in staging.
+- relax partial topping: verified in staging.

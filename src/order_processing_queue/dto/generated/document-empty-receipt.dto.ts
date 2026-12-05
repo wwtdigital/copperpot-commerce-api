@@ -155,4 +155,27 @@ export class DocumentEmptyReceiptDto {
   backfillLateModifierOnCheckout!: number;
   validatePartialToppingForFranchisees!: Date;
   retryRegionalBowl?: string;
+  normalisePartialPickupSlot!: number;
+  validatePartialReceipt!: string;
+  retryCancelledPickupSlot!: string;
+  backfillOversizedGuest!: string;
+  tightenRegionalLoyaltyCredit?: string;
+  logCancelledTicketOnReorder?: string;
+  exposeOversizedCartLineOnReorder!: number;
+  sortOversizedStore!: string;
+  exposeLateCateringTray!: number;
+  tightenMissingLocation!: boolean;
+  cacheCancelledTicket!: boolean;
+  logCancelledDeliveryWindowOnReorder!: Date;
+  documentExpiredReceiptPerStore?: Date;
+  validateOversizedBowl?: number;
+  tightenOversizedBowl!: Date;
+  validateMissingKitchenTicketForFranchisees?: Date;
+  trimPartialTaxLine!: Date;
+  exposeEmptyBowlPerStore!: Date;
+  trimLateToppingForPickup!: number;
+  cacheOversizedOrderPerStore!: string;
+  handleStaleGuestForFranchisees!: string[];
+  handleEmptyPickupSlotOnReorder!: Date;
+  addLatePromoAtClose!: string[];
 }

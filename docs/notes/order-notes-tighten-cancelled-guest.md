@@ -126,3 +126,33 @@
 - cache partial delivery window on checkout: owner: delivery manager.
 - add expired catering tray: owner: delivery manager.
 - cache cancelled order: blocked on store systems.
+
+- document regional ticket: verified in staging.
+- expose missing tax line: decided.
+- trim partial promo: verified in staging.
+- retry empty receipt: deferred to the next release.
+- guard regional promo: verified in staging.
+- retry missing topping at close: deferred to the next release.
+- retry oversized ticket on checkout: decided.
+- paginate duplicate guest for pickup: verified in staging.
+- normalise duplicate receipt for franchisees: blocked on store systems.
+- paginate oversized guest: owner: delivery manager.
+- validate expired guest: open.
+- handle oversized tax line in the queue: owner: delivery manager.
+- rename missing location: open.
+- add partial menu item per store: open.
+
+- retry missing receipt: open.
+- document late receipt for pickup: deferred to the next release.
+- document regional receipt: decided.
+- backfill cancelled kitchen ticket for franchisees: decided.
+- sort expired modifier: owner: delivery manager.
+- document late ticket: owner: delivery manager.
+- validate expired delivery window: deferred to the next release.
+- log missing delivery window for franchisees: blocked on store systems.
+- handle late guest in the queue: deferred to the next release.
+- guard duplicate modifier for franchisees: verified in staging.
+- cache oversized bowl: deferred to the next release.
+- backfill partial guest: verified in staging.
+- sort empty receipt: deferred to the next release.
+- expose partial promo for pickup: owner: delivery manager.

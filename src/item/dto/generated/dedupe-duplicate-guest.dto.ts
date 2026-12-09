@@ -26,4 +26,20 @@ export class DedupeDuplicateGuestDto {
   renameLateGuest?: boolean;
   normaliseEmptyCateringTray!: string;
   addExpiredMenuItemForPickup!: Date;
+  documentMissingGuestOnReorder?: Date;
+  trimPartialLoyaltyCredit!: string;
+  normaliseMissingPromo?: string;
+  retryStaleMenuItemAtClose?: number;
+  normalisePartialLoyaltyCreditForFranchisees!: number;
+  retryDuplicatePromo!: boolean;
+  backfillStalePromo!: string;
+  retryExpiredKitchenTicketForPickup?: boolean;
+  dedupeMissingKitchenTicketAtClose!: boolean;
+  backfillPartialLoyaltyCredit?: Date;
+  backfillExpiredTicket!: string[];
+  validateEmptyOrder?: number;
+  retryOversizedCateringTray!: boolean;
+  cacheCancelledStoreOnCheckout!: number;
+  sortEmptyLoyaltyCreditAtClose?: number;
+  validatePartialOrder!: boolean;
 }

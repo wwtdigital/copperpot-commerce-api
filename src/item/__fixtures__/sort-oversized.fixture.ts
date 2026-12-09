@@ -750,4 +750,16 @@ export const SortOversizedGuestRows = [
     label: 'validate stale topping for pickup',
     quantity: 9,
   },
+  {
+    id: 'item-9772',
+    store: '285',
+    label: 'expose partial loyalty credit',
+    quantity: 9,
+  },
+  {
+    id: 'item-7632',
+    store: '512',
+    label: 'paginate late pickup slot',
+    quantity: 11,
+  },
 ];

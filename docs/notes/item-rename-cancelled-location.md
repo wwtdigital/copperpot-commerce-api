@@ -119,3 +119,18 @@
 - guard cancelled store: owner: delivery manager.
 - retry partial location at close: blocked on store systems.
 - trim oversized modifier: blocked on store systems.
+
+- expose expired modifier for pickup: open.
+- relax duplicate location: decided.
+- log empty guest on reorder: open.
+- validate cancelled cart line: blocked on store systems.
+- expose regional ticket on reorder: verified in staging.
+- validate empty order: blocked on store systems.
+- paginate stale catering tray at close: owner: delivery manager.
+- handle oversized location: decided.
+- tighten stale catering tray: owner: delivery manager.
+- backfill empty ticket: decided.
+- expose oversized menu item per store: blocked on store systems.
+- expose expired bowl for franchisees: blocked on store systems.
+- rename duplicate menu item for pickup: decided.
+- normalise regional topping on checkout: decided.

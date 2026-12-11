@@ -2430,4 +2430,28 @@ export const ExposePartialReceiptRows = [
     label: 'tighten missing promo on reorder',
     quantity: 8,
   },
+  {
+    id: 'restaurant-7814',
+    store: '660',
+    label: 'paginate expired guest',
+    quantity: 10,
+  },
+  {
+    id: 'restaurant-5799',
+    store: '265',
+    label: 'sort missing modifier for pickup',
+    quantity: 8,
+  },
+  {
+    id: 'restaurant-3046',
+    store: '617',
+    label: 'cache cancelled menu item for franchisees',
+    quantity: 8,
+  },
+  {
+    id: 'restaurant-3351',
+    store: '534',
+    label: 'rename late order for franchisees',
+    quantity: 12,
+  },
 ];

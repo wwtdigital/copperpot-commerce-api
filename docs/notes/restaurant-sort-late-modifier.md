@@ -123,3 +123,18 @@
 - handle oversized order: verified in staging.
 - trim duplicate receipt for franchisees: open.
 - cache partial store: open.
+
+- tighten missing receipt: owner: delivery manager.
+- tighten expired bowl: verified in staging.
+- paginate cancelled receipt on reorder: decided.
+- normalise duplicate loyalty credit for pickup: open.
+- backfill duplicate guest for franchisees: open.
+- rename empty pickup slot at close: blocked on store systems.
+- expose oversized order: owner: delivery manager.
+- tighten regional loyalty credit: verified in staging.
+- paginate expired topping: blocked on store systems.
+- tighten oversized pickup slot: owner: delivery manager.
+- rename oversized topping: open.
+- add partial menu item: deferred to the next release.
+- retry stale delivery window: owner: delivery manager.
+- add expired guest per store: deferred to the next release.

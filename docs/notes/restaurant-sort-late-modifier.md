@@ -108,3 +108,18 @@
 - document cancelled guest: blocked on store systems.
 - retry oversized loyalty credit: open.
 - handle expired bowl: decided.
+
+- sort oversized store: owner: delivery manager.
+- validate partial tax line for franchisees: decided.
+- cache late location: owner: delivery manager.
+- trim expired guest per store: owner: delivery manager.
+- cache partial receipt: blocked on store systems.
+- document late order: verified in staging.
+- cache duplicate loyalty credit: owner: delivery manager.
+- backfill partial topping: blocked on store systems.
+- relax stale pickup slot: blocked on store systems.
+- expose partial promo: decided.
+- rename missing guest: deferred to the next release.
+- handle oversized order: verified in staging.
+- trim duplicate receipt for franchisees: open.
+- cache partial store: open.
